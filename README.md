@@ -37,14 +37,13 @@ python -m unittest discover testler
 
 ## Takım arkadaşları için
 
-Dört özellik bilerek boş bırakıldı. Herkes birini alır:
+Üç özellik bilerek boş bırakıldı. Herkes birini alır:
 
 | Görev | Tarif | Çalışılacak klasör |
 |---|---|---|
 | 1. Olağandışı gün tespiti | [tarif](gorevler/1-olagandisi-gun.md) | `src/ozellikler/olagandisi-gun/` |
 | 2. Kavşak haritası | [tarif](gorevler/2-harita.md) | `src/ozellikler/harita/` |
 | 3. Yeşil ışık önerisi | [tarif](gorevler/3-isik-suresi.md) | `src/ozellikler/isik-suresi/` |
-| 4. Yağmur etkisi | [tarif](gorevler/4-yagmur-etkisi.md) | `src/ozellikler/yagmur-etkisi/` |
 
 1. Bu sayfada **Fork** düğmesine bas ve kendi kopyanı bilgisayarına indir (`git clone ...`).
 2. Yeni dal aç: `git switch -c gorev-1`

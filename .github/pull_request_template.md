@@ -1,6 +1,6 @@
 ## Hangi görev?
 
-<!-- Görev 1, 2, 3 ya da 4 -->
+<!-- Görev 1, 2 ya da 3 -->
 
 ## Ne yaptım?
 
