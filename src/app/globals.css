@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --zemin: #ffffff;
+  --yuzey: #eceeed;
+  --yazi: #1b1f23;
+  --soluk: #565d63;
+  --cizgi: #d5d9da;
+  --tabela: #075a96;
+  --vurgu: #075a96;
+  --asfalt: #2c3034;
+}
+.dark {
+  --zemin: #15181b;
+  --yuzey: #20252a;
+  --yazi: #f1f2f0;
+  --soluk: #a9b0b5;
+  --cizgi: #363d43;
+  --tabela: #0a4f82;
+  --vurgu: #64b1ee;
+  --asfalt: #0c0e10;
+}
+
+@theme inline {
+  --color-zemin: var(--zemin);
+  --color-yuzey: var(--yuzey);
+  --color-yazi: var(--yazi);
+  --color-soluk: var(--soluk);
+  --color-cizgi: var(--cizgi);
+  --color-tabela: var(--tabela);
+  --color-vurgu: var(--vurgu);
+  --color-asfalt: var(--asfalt);
+  --font-sans: var(--font-overpass), "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  body { @apply bg-zemin text-yazi overflow-x-clip; font-size: 17px; line-height: 1.5; }
+  button:not(:disabled), select { cursor: pointer; }
+  :focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+}
+
+/* Sayfa kenar boşluğu: içerik en çok 1240px */
+@utility bant { padding-inline: max(5vw, 16px, calc((100vw - 1240px) / 2)); }
+
+/* Yol tabelası: mavi zemin, içeride beyaz çerçeve */
+@utility tabela {
+  background: var(--tabela);
+  color: #fff;
+  border-radius: 18px;
+  box-shadow: inset 0 0 0 5px var(--tabela), inset 0 0 0 8px #fff;
+}
+
+/* Zaman kaydırıcısı: kesik şeritli yol */
+.yol { appearance: none; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; }
+.yol::-webkit-slider-runnable-track { height: 22px; border-radius: 6px; background: repeating-linear-gradient(90deg, #fff 0 16px, transparent 16px 32px) center / 100% 2px no-repeat, #3a4046; }
+.yol::-moz-range-track { height: 22px; border-radius: 6px; background: repeating-linear-gradient(90deg, #fff 0 16px, transparent 16px 32px) center / 100% 2px no-repeat, #3a4046; }
+.yol::-webkit-slider-thumb { appearance: none; width: 30px; height: 30px; margin-top: -4px; border-radius: 50%; background: #fff; border: 7px solid #0b69ad; box-shadow: 0 1px 4px rgb(0 0 0 / .5); }
+.yol::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 7px solid #0b69ad; box-shadow: 0 1px 4px rgb(0 0 0 / .5); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
