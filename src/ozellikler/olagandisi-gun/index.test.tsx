@@ -11,7 +11,8 @@ describe("olağandışı gün tespiti", () => {
   it("maç gününü takvimden gösterir", () => {
     const html = ciz("Acemler", 6 * 96 + 68);
     expect(html).toContain("Maç günü");
-    expect(html).toContain("özel gün takviminde maç kaydı var");
+    expect(html).toContain("maç olacağı önceden kaydedilmiş");
+    expect(html).toContain("özel gün takviminden alınıyor");
   });
 
   it("Acemler'de 7 Mayıs kazasını yalnızca iki ölçümden sonra gösterir", () => {

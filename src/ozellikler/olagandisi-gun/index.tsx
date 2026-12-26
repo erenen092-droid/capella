@@ -82,7 +82,7 @@ export default function OlagandisiGun(durum: Durum) {
   const etiket = macaVar ? "Maç günü" : tespit ? "Olası kaza" : "Normal";
   const simge = macaVar ? "⚽" : tespit ? "⚠" : "✓";
   const neden = macaVar
-    ? `${gunYaz(durum.an)} için bu kavşağın özel gün takviminde maç kaydı var. Maç bilgisi önceden tanımlı; kaza ölçümlerinden çıkarılmıyor.`
+    ? `${gunYaz(durum.an)} günü maç olacağı önceden kaydedilmiş. Bilgi bu kavşağın özel gün takviminden alınıyor.`
     : tespit
       ? `${saatYaz(tespit.an)}’te ${sayiYaz(tespit.beklenen)} araç bekleniyordu, ${sayiYaz(tespit.gecen)} araç geçti. İki ölçüm üst üste kapasitenin %25’inden fazla düşük kaldı.`
       : `Seçili ana, ${saatYaz(durum.an)}, kadar iki düşük ölçüm art arda görülmedi.`;
