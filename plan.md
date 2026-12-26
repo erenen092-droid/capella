@@ -14,6 +14,7 @@ Kavşaklardaki sayaçlar 15 dakikada bir araç sayısı üretiyor. Trafik kontro
 | | Harita | **Görev 2** |
 | "Maç ve kaza günleri gibi olağandışı günleri ayırt etsin." (**zorluk**) | Olağandışı gün tespiti | **Görev 1** |
 | Hikâye: "Işık sürelerini önceden ayarlamak için" | Yeşil ışık süresi önerisi | **Görev 3** |
+| Örnek verideki `yagmur` sütunu | Yağmur etkisi | **Görev 4** |
 | Hocanın notu: "Test verisi hep gelecekten olmalı; rastgele bölmek hile olur." | Zamana göre bölme ve bunu denetleyen testler | Temel sürüm |
 
 ## 2. Nasıl çalışıyor?
@@ -71,15 +72,16 @@ Müşteri yalnızca iki örnek satır verdi ve çoğaltılmasına izin verdi. Bu
 
 **Ölçü:** Ortalama mutlak hata (araç). Normal, maç ve kaza günleri ayrı ayrı raporlanır; zayıf nokta gizlenmez.
 
-## 6. Takım arkadaşlarına bırakılan 3 özellik
+## 6. Takım arkadaşlarına bırakılan 4 özellik
 
-Üçü birbirinden bağımsızdır. Herkes kendi klasöründe çalıştığı için PR'lar çakışmaz ve istenen sırayla birleştirilebilir.
+Dördü birbirinden bağımsızdır. Herkes kendi klasöründe çalıştığı için PR'lar çakışmaz ve istenen sırayla birleştirilebilir.
 
 | Görev | Klasör | Tarif |
 |---|---|---|
 | 1. Olağandışı gün tespiti | `src/ozellikler/olagandisi-gun/` | [gorevler/1-olagandisi-gun.md](gorevler/1-olagandisi-gun.md) |
 | 2. Kavşak haritası | `src/ozellikler/harita/` | [gorevler/2-harita.md](gorevler/2-harita.md) |
 | 3. Yeşil ışık önerisi | `src/ozellikler/isik-suresi/` | [gorevler/3-isik-suresi.md](gorevler/3-isik-suresi.md) |
+| 4. Yağmur etkisi | `src/ozellikler/yagmur-etkisi/` | [gorevler/4-yagmur-etkisi.md](gorevler/4-yagmur-etkisi.md) |
 
 ## 7. Yayın
 
@@ -93,4 +95,4 @@ Müşteri yalnızca iki örnek satır verdi ve çoğaltılmasına izin verdi. Bu
 - [x] Testler, eğitim verisinin test döneminden önce bittiğini doğruluyor
 - [x] Üç sayfa masaüstünde ve telefonda çalışıyor
 - [x] Site Vercel'de yayında: https://capella-zeta.vercel.app
-- [ ] Üç görev PR'ı birleşti (takım arkadaşları)
+- [ ] Dört görev PR'ı birleşti (takım arkadaşları)
