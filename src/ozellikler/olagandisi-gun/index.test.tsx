@@ -9,7 +9,9 @@ const ciz = (kavsak: string, an: number) => renderToString(
 
 describe("olağandışı gün tespiti", () => {
   it("maç gününü takvimden gösterir", () => {
-    expect(ciz("Acemler", 6 * 96 + 68)).toContain("Maç günü");
+    const html = ciz("Acemler", 6 * 96 + 68);
+    expect(html).toContain("Maç günü");
+    expect(html).toContain("özel gün takviminde maç kaydı var");
   });
 
   it("Acemler'de 7 Mayıs kazasını yalnızca iki ölçümden sonra gösterir", () => {
