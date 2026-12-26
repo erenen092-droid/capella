@@ -15,14 +15,16 @@ describe("olağandışı gün tespiti", () => {
   });
 
   it("Acemler'de 7 Mayıs kazasını yalnızca iki ölçümden sonra gösterir", () => {
+    expect(ciz("Acemler", 3 * 96 + 74)).toContain("Normal");
     expect(ciz("Acemler", 3 * 96 + 75)).toContain("Normal");
-    expect(ciz("Acemler", 3 * 96 + 76)).toContain("Olası kaza");
+    const html = ciz("Acemler", 3 * 96 + 76);
+    expect(html).toContain("Olası kaza");
+    expect(html).toContain("19:00’te 912 araç bekleniyordu, 249 araç geçti");
   });
 
   it("Mayıs test döneminin karnesini gösterir", () => {
-    const html = ciz("Acemler", 0);
-    expect(html).toContain("kazanın ");
-    expect(html).toContain("’sı yakalandı");
-    expect(html).toContain("yanlış alarm");
+    const metin = ciz("Acemler", 0).replace(/<!-- -->/g, "").replace(/<[^>]*>/g, "");
+    expect(metin).toContain("6 kazanın 6’sı yakalandı, 1 yanlış alarm");
+    expect(metin).toContain("18–31 Mayıs denemesinde 2 kazanın 2’si yakalandı, 1 yanlış alarm çıktı");
   });
 });
