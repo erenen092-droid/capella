@@ -2,6 +2,8 @@
 
 Kent Trafik Merkezi için, Bursa'daki beş kavşakta **bir saat sonrasının** trafik yoğunluğunu tahmin eden ders projesi (Yapay Zekâya Giriş).
 
+**Canlı site: https://capella-zeta.vercel.app**
+
 - Proje planı: [plan.md](plan.md)
 - Veri yapaydır; müşteri dosyasındaki iki örnek satırdan çoğaltılmıştır.
 - Test verisi rastgele seçilmez, her zaman eğitim verisinden **sonraki** haftalardır.
@@ -49,6 +51,8 @@ python -m unittest discover testler
 4. Uygulamayı yukarıdaki komutlarla aç, "Bitti sayılması için" listesini kendin dene.
 5. Kaydet ve gönder: `git add .`, `git commit -m "Görev 1: olağandışı gün tespiti"`, `git push -u origin gorev-1`
 6. GitHub'da **Compare & pull request** düğmesine bas, formu doldur.
+
+PR `main`'e birleşince Vercel siteyi kendiliğinden günceller.
 
 ## Klasörler
 

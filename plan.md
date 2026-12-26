@@ -92,5 +92,5 @@ Müşteri yalnızca iki örnek satır verdi ve çoğaltılmasına izin verdi. Bu
 - [x] Model, test döneminde iki basit kuraldan da iyi
 - [x] Testler, eğitim verisinin test döneminden önce bittiğini doğruluyor
 - [x] Üç sayfa masaüstünde ve telefonda çalışıyor
-- [ ] Site Vercel'de yayında
+- [x] Site Vercel'de yayında: https://capella-zeta.vercel.app
 - [ ] Üç görev PR'ı birleşti (takım arkadaşları)
